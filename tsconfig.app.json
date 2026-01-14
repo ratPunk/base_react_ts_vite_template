@@ -20,9 +20,15 @@
     "strict": true,
     "noUnusedLocals": true,
     "noUnusedParameters": true,
-    "erasableSyntaxOnly": true,
     "noFallthroughCasesInSwitch": true,
-    "noUncheckedSideEffectImports": true
+    "noUncheckedSideEffectImports": true,
+    
+    /* Important fixes */
+    "forceConsistentCasingInFileNames": true,  // <-- добавьте эту строку
+    "allowSyntheticDefaultImports": true,      // <-- полезно для совместимости
+    "resolveJsonModule": true,                // <-- для импорта JSON файлов
+    "isolatedModules": true,                  // <-- требуется для Vite
+    "esModuleInterop": true                   // <-- для совместимости с CommonJS
   },
   "include": ["src"]
 }
